@@ -119,6 +119,12 @@
     box-shadow:0 0 0 3px rgba(249,115,22,.12);
   }
   .login-card select option { background:var(--card); }
+  .login-card select optgroup {
+    background: #0d0f12;
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
   .btn-login {
     width:100%;
     padding:13px;
@@ -659,12 +665,180 @@
         <label class="field-label">Cabang</label>
         <select id="branch-select">
           <option value="">— Pilih Cabang —</option>
-          <option value="Jakarta Pusat">Jakarta Pusat</option>
-          <option value="Jakarta Utara">Jakarta Utara</option>
-          <option value="Surabaya">Surabaya</option>
-          <option value="Medan">Medan</option>
-          <option value="Makassar">Makassar</option>
-          <option value="Balikpapan">Balikpapan</option>
+          <optgroup label="── ACEH ──">
+            <option value="Banda Aceh">Banda Aceh</option>
+            <option value="Lhokseumawe">Lhokseumawe</option>
+            <option value="Langsa">Langsa</option>
+            <option value="Sabang">Sabang</option>
+          </optgroup>
+          <optgroup label="── SUMATERA UTARA ──">
+            <option value="Medan">Medan</option>
+            <option value="Binjai">Binjai</option>
+            <option value="Pematangsiantar">Pematangsiantar</option>
+            <option value="Padangsidimpuan">Padangsidimpuan</option>
+            <option value="Tebing Tinggi">Tebing Tinggi</option>
+          </optgroup>
+          <optgroup label="── SUMATERA BARAT ──">
+            <option value="Padang">Padang</option>
+            <option value="Bukittinggi">Bukittinggi</option>
+            <option value="Payakumbuh">Payakumbuh</option>
+            <option value="Solok">Solok</option>
+          </optgroup>
+          <optgroup label="── RIAU ──">
+            <option value="Pekanbaru">Pekanbaru</option>
+            <option value="Dumai">Dumai</option>
+            <option value="Bangkinang">Bangkinang</option>
+          </optgroup>
+          <optgroup label="── KEPULAUAN RIAU ──">
+            <option value="Batam">Batam</option>
+            <option value="Tanjungpinang">Tanjungpinang</option>
+          </optgroup>
+          <optgroup label="── JAMBI ──">
+            <option value="Jambi">Jambi</option>
+            <option value="Sungai Penuh">Sungai Penuh</option>
+          </optgroup>
+          <optgroup label="── SUMATERA SELATAN ──">
+            <option value="Palembang">Palembang</option>
+            <option value="Lubuklinggau">Lubuklinggau</option>
+            <option value="Prabumulih">Prabumulih</option>
+            <option value="Pagar Alam">Pagar Alam</option>
+          </optgroup>
+          <optgroup label="── BANGKA BELITUNG ──">
+            <option value="Pangkalpinang">Pangkalpinang</option>
+          </optgroup>
+          <optgroup label="── BENGKULU ──">
+            <option value="Bengkulu">Bengkulu</option>
+          </optgroup>
+          <optgroup label="── LAMPUNG ──">
+            <option value="Bandar Lampung">Bandar Lampung</option>
+            <option value="Metro">Metro</option>
+          </optgroup>
+          <optgroup label="── DKI JAKARTA ──">
+            <option value="Jakarta Pusat">Jakarta Pusat</option>
+            <option value="Jakarta Utara">Jakarta Utara</option>
+            <option value="Jakarta Barat">Jakarta Barat</option>
+            <option value="Jakarta Selatan">Jakarta Selatan</option>
+            <option value="Jakarta Timur">Jakarta Timur</option>
+          </optgroup>
+          <optgroup label="── JAWA BARAT ──">
+            <option value="Bandung">Bandung</option>
+            <option value="Bekasi">Bekasi</option>
+            <option value="Bogor">Bogor</option>
+            <option value="Depok">Depok</option>
+            <option value="Cimahi">Cimahi</option>
+            <option value="Cirebon">Cirebon</option>
+            <option value="Sukabumi">Sukabumi</option>
+            <option value="Tasikmalaya">Tasikmalaya</option>
+            <option value="Banjar">Banjar</option>
+          </optgroup>
+          <optgroup label="── BANTEN ──">
+            <option value="Serang">Serang</option>
+            <option value="Tangerang">Tangerang</option>
+            <option value="Tangerang Selatan">Tangerang Selatan</option>
+            <option value="Cilegon">Cilegon</option>
+          </optgroup>
+          <optgroup label="── JAWA TENGAH ──">
+            <option value="Semarang">Semarang</option>
+            <option value="Solo">Solo</option>
+            <option value="Magelang">Magelang</option>
+            <option value="Salatiga">Salatiga</option>
+            <option value="Pekalongan">Pekalongan</option>
+            <option value="Tegal">Tegal</option>
+          </optgroup>
+          <optgroup label="── DI YOGYAKARTA ──">
+            <option value="Yogyakarta">Yogyakarta</option>
+          </optgroup>
+          <optgroup label="── JAWA TIMUR ──">
+            <option value="Surabaya">Surabaya</option>
+            <option value="Malang">Malang</option>
+            <option value="Kediri">Kediri</option>
+            <option value="Blitar">Blitar</option>
+            <option value="Madiun">Madiun</option>
+            <option value="Mojokerto">Mojokerto</option>
+            <option value="Pasuruan">Pasuruan</option>
+            <option value="Probolinggo">Probolinggo</option>
+            <option value="Batu">Batu</option>
+          </optgroup>
+          <optgroup label="── BALI ──">
+            <option value="Denpasar">Denpasar</option>
+          </optgroup>
+          <optgroup label="── NUSA TENGGARA BARAT ──">
+            <option value="Mataram">Mataram</option>
+            <option value="Bima">Bima</option>
+          </optgroup>
+          <optgroup label="── NUSA TENGGARA TIMUR ──">
+            <option value="Kupang">Kupang</option>
+          </optgroup>
+          <optgroup label="── KALIMANTAN BARAT ──">
+            <option value="Pontianak">Pontianak</option>
+            <option value="Singkawang">Singkawang</option>
+          </optgroup>
+          <optgroup label="── KALIMANTAN TENGAH ──">
+            <option value="Palangkaraya">Palangkaraya</option>
+          </optgroup>
+          <optgroup label="── KALIMANTAN SELATAN ──">
+            <option value="Banjarmasin">Banjarmasin</option>
+            <option value="Banjarbaru">Banjarbaru</option>
+          </optgroup>
+          <optgroup label="── KALIMANTAN TIMUR ──">
+            <option value="Samarinda">Samarinda</option>
+            <option value="Balikpapan">Balikpapan</option>
+            <option value="Bontang">Bontang</option>
+          </optgroup>
+          <optgroup label="── KALIMANTAN UTARA ──">
+            <option value="Tarakan">Tarakan</option>
+            <option value="Nunukan">Nunukan</option>
+          </optgroup>
+          <optgroup label="── SULAWESI UTARA ──">
+            <option value="Manado">Manado</option>
+            <option value="Bitung">Bitung</option>
+            <option value="Tomohon">Tomohon</option>
+            <option value="Kotamobagu">Kotamobagu</option>
+          </optgroup>
+          <optgroup label="── GORONTALO ──">
+            <option value="Gorontalo">Gorontalo</option>
+          </optgroup>
+          <optgroup label="── SULAWESI TENGAH ──">
+            <option value="Palu">Palu</option>
+          </optgroup>
+          <optgroup label="── SULAWESI BARAT ──">
+            <option value="Mamuju">Mamuju</option>
+          </optgroup>
+          <optgroup label="── SULAWESI SELATAN ──">
+            <option value="Makassar">Makassar</option>
+            <option value="Parepare">Parepare</option>
+            <option value="Palopo">Palopo</option>
+          </optgroup>
+          <optgroup label="── SULAWESI TENGGARA ──">
+            <option value="Kendari">Kendari</option>
+            <option value="Bau-Bau">Bau-Bau</option>
+          </optgroup>
+          <optgroup label="── MALUKU ──">
+            <option value="Ambon">Ambon</option>
+            <option value="Tual">Tual</option>
+          </optgroup>
+          <optgroup label="── MALUKU UTARA ──">
+            <option value="Ternate">Ternate</option>
+            <option value="Tidore Kepulauan">Tidore Kepulauan</option>
+          </optgroup>
+          <optgroup label="── PAPUA BARAT ──">
+            <option value="Manokwari">Manokwari</option>
+          </optgroup>
+          <optgroup label="── PAPUA BARAT DAYA ──">
+            <option value="Sorong">Sorong</option>
+          </optgroup>
+          <optgroup label="── PAPUA ──">
+            <option value="Jayapura">Jayapura</option>
+          </optgroup>
+          <optgroup label="── PAPUA SELATAN ──">
+            <option value="Merauke">Merauke</option>
+          </optgroup>
+          <optgroup label="── PAPUA TENGAH ──">
+            <option value="Nabire">Nabire</option>
+          </optgroup>
+          <optgroup label="── PAPUA PEGUNUNGAN ──">
+            <option value="Wamena">Wamena</option>
+          </optgroup>
         </select>
       </div>
       <div class="field-wrap">
@@ -900,13 +1074,142 @@
 // DATA STORE (localStorage per branch)
 // ═══════════════════════════════════════════
 const BRANCHES = {
-  "Jakarta Pusat": { pass:"1234", code:"JKP" },
-  "Jakarta": { pass:"1234", code:"JKU" },
-  "Surabaya":      { pass:"1234", code:"SBY" },
-  "Medan":         { pass:"1234", code:"MDN" },
-  "Makassar":      { pass:"1234", code:"MKS" },
-  "Balikpapan":    { pass:"1234", code:"BPP" },
-  "Pontianak":    { pass:"1234", code:"PNK" },
+  /* ── ACEH ── */
+  "Banda Aceh":        { pass:"1234", code:"BNA", prov:"Aceh" },
+  "Lhokseumawe":       { pass:"1234", code:"LSW", prov:"Aceh" },
+  "Langsa":            { pass:"1234", code:"LGS", prov:"Aceh" },
+  "Sabang":            { pass:"1234", code:"SBG", prov:"Aceh" },
+  /* ── SUMATERA UTARA ── */
+  "Medan":             { pass:"1234", code:"MDN", prov:"Sumatera Utara" },
+  "Binjai":            { pass:"1234", code:"BNJ", prov:"Sumatera Utara" },
+  "Pematangsiantar":   { pass:"1234", code:"PMS", prov:"Sumatera Utara" },
+  "Padangsidimpuan":   { pass:"1234", code:"PDI", prov:"Sumatera Utara" },
+  "Tebing Tinggi":     { pass:"1234", code:"TBT", prov:"Sumatera Utara" },
+  /* ── SUMATERA BARAT ── */
+  "Padang":            { pass:"1234", code:"PDG", prov:"Sumatera Barat" },
+  "Bukittinggi":       { pass:"1234", code:"BKT", prov:"Sumatera Barat" },
+  "Payakumbuh":        { pass:"1234", code:"PYK", prov:"Sumatera Barat" },
+  "Solok":             { pass:"1234", code:"SLK", prov:"Sumatera Barat" },
+  /* ── RIAU ── */
+  "Pekanbaru":         { pass:"1234", code:"PKU", prov:"Riau" },
+  "Dumai":             { pass:"1234", code:"DUM", prov:"Riau" },
+  "Bangkinang":        { pass:"1234", code:"BKN", prov:"Riau" },
+  /* ── KEPULAUAN RIAU ── */
+  "Batam":             { pass:"1234", code:"BTM", prov:"Kepulauan Riau" },
+  "Tanjungpinang":     { pass:"1234", code:"TJP", prov:"Kepulauan Riau" },
+  /* ── JAMBI ── */
+  "Jambi":             { pass:"1234", code:"JMB", prov:"Jambi" },
+  "Sungai Penuh":      { pass:"1234", code:"SGP", prov:"Jambi" },
+  /* ── SUMATERA SELATAN ── */
+  "Palembang":         { pass:"1234", code:"PLB", prov:"Sumatera Selatan" },
+  "Lubuklinggau":      { pass:"1234", code:"LLG", prov:"Sumatera Selatan" },
+  "Prabumulih":        { pass:"1234", code:"PBM", prov:"Sumatera Selatan" },
+  "Pagar Alam":        { pass:"1234", code:"PGA", prov:"Sumatera Selatan" },
+  /* ── BANGKA BELITUNG ── */
+  "Pangkalpinang":     { pass:"1234", code:"PKP", prov:"Bangka Belitung" },
+  /* ── BENGKULU ── */
+  "Bengkulu":          { pass:"1234", code:"BKL", prov:"Bengkulu" },
+  /* ── LAMPUNG ── */
+  "Bandar Lampung":    { pass:"1234", code:"BDL", prov:"Lampung" },
+  "Metro":             { pass:"1234", code:"MTR", prov:"Lampung" },
+  /* ── DKI JAKARTA ── */
+  "Jakarta Pusat":     { pass:"1234", code:"JKP", prov:"DKI Jakarta" },
+  "Jakarta Utara":     { pass:"1234", code:"JKU", prov:"DKI Jakarta" },
+  "Jakarta Barat":     { pass:"1234", code:"JKB", prov:"DKI Jakarta" },
+  "Jakarta Selatan":   { pass:"1234", code:"JKS", prov:"DKI Jakarta" },
+  "Jakarta Timur":     { pass:"1234", code:"JKT", prov:"DKI Jakarta" },
+  /* ── JAWA BARAT ── */
+  "Bandung":           { pass:"1234", code:"BDG", prov:"Jawa Barat" },
+  "Bekasi":            { pass:"1234", code:"BKS", prov:"Jawa Barat" },
+  "Bogor":             { pass:"1234", code:"BGR", prov:"Jawa Barat" },
+  "Depok":             { pass:"1234", code:"DPK", prov:"Jawa Barat" },
+  "Cimahi":            { pass:"1234", code:"CMH", prov:"Jawa Barat" },
+  "Cirebon":           { pass:"1234", code:"CRB", prov:"Jawa Barat" },
+  "Sukabumi":          { pass:"1234", code:"SKB", prov:"Jawa Barat" },
+  "Tasikmalaya":       { pass:"1234", code:"TSM", prov:"Jawa Barat" },
+  "Banjar":            { pass:"1234", code:"BJR", prov:"Jawa Barat" },
+  /* ── BANTEN ── */
+  "Serang":            { pass:"1234", code:"SRG", prov:"Banten" },
+  "Tangerang":         { pass:"1234", code:"TNG", prov:"Banten" },
+  "Tangerang Selatan": { pass:"1234", code:"TGS", prov:"Banten" },
+  "Cilegon":           { pass:"1234", code:"CLG", prov:"Banten" },
+  /* ── JAWA TENGAH ── */
+  "Semarang":          { pass:"1234", code:"SMG", prov:"Jawa Tengah" },
+  "Solo":              { pass:"1234", code:"SLO", prov:"Jawa Tengah" },
+  "Magelang":          { pass:"1234", code:"MGL", prov:"Jawa Tengah" },
+  "Salatiga":          { pass:"1234", code:"SLT", prov:"Jawa Tengah" },
+  "Pekalongan":        { pass:"1234", code:"PKL", prov:"Jawa Tengah" },
+  "Tegal":             { pass:"1234", code:"TGL", prov:"Jawa Tengah" },
+  /* ── DI YOGYAKARTA ── */
+  "Yogyakarta":        { pass:"1234", code:"YGY", prov:"DI Yogyakarta" },
+  /* ── JAWA TIMUR ── */
+  "Surabaya":          { pass:"1234", code:"SBY", prov:"Jawa Timur" },
+  "Malang":            { pass:"1234", code:"MLG", prov:"Jawa Timur" },
+  "Kediri":            { pass:"1234", code:"KDR", prov:"Jawa Timur" },
+  "Blitar":            { pass:"1234", code:"BLT", prov:"Jawa Timur" },
+  "Madiun":            { pass:"1234", code:"MDU", prov:"Jawa Timur" },
+  "Mojokerto":         { pass:"1234", code:"MJK", prov:"Jawa Timur" },
+  "Pasuruan":          { pass:"1234", code:"PSR", prov:"Jawa Timur" },
+  "Probolinggo":       { pass:"1234", code:"PBL", prov:"Jawa Timur" },
+  "Batu":              { pass:"1234", code:"BTU", prov:"Jawa Timur" },
+  /* ── BALI ── */
+  "Denpasar":          { pass:"1234", code:"DPS", prov:"Bali" },
+  /* ── NTB ── */
+  "Mataram":           { pass:"1234", code:"MTM", prov:"Nusa Tenggara Barat" },
+  "Bima":              { pass:"1234", code:"BIM", prov:"Nusa Tenggara Barat" },
+  /* ── NTT ── */
+  "Kupang":            { pass:"1234", code:"KPG", prov:"Nusa Tenggara Timur" },
+  /* ── KALIMANTAN BARAT ── */
+  "Pontianak":         { pass:"1234", code:"PTK", prov:"Kalimantan Barat" },
+  "Singkawang":        { pass:"1234", code:"SKW", prov:"Kalimantan Barat" },
+  /* ── KALIMANTAN TENGAH ── */
+  "Palangkaraya":      { pass:"1234", code:"PKY", prov:"Kalimantan Tengah" },
+  /* ── KALIMANTAN SELATAN ── */
+  "Banjarmasin":       { pass:"1234", code:"BJM", prov:"Kalimantan Selatan" },
+  "Banjarbaru":        { pass:"1234", code:"BJB", prov:"Kalimantan Selatan" },
+  /* ── KALIMANTAN TIMUR ── */
+  "Samarinda":         { pass:"1234", code:"SMD", prov:"Kalimantan Timur" },
+  "Balikpapan":        { pass:"1234", code:"BPP", prov:"Kalimantan Timur" },
+  "Bontang":           { pass:"1234", code:"BTG", prov:"Kalimantan Timur" },
+  /* ── KALIMANTAN UTARA ── */
+  "Tarakan":           { pass:"1234", code:"TRK", prov:"Kalimantan Utara" },
+  "Nunukan":           { pass:"1234", code:"NNK", prov:"Kalimantan Utara" },
+  /* ── SULAWESI UTARA ── */
+  "Manado":            { pass:"1234", code:"MND", prov:"Sulawesi Utara" },
+  "Bitung":            { pass:"1234", code:"BTG2",prov:"Sulawesi Utara" },
+  "Tomohon":           { pass:"1234", code:"TMH", prov:"Sulawesi Utara" },
+  "Kotamobagu":        { pass:"1234", code:"KTM", prov:"Sulawesi Utara" },
+  /* ── GORONTALO ── */
+  "Gorontalo":         { pass:"1234", code:"GTO", prov:"Gorontalo" },
+  /* ── SULAWESI TENGAH ── */
+  "Palu":              { pass:"1234", code:"PLU", prov:"Sulawesi Tengah" },
+  /* ── SULAWESI BARAT ── */
+  "Mamuju":            { pass:"1234", code:"MJU", prov:"Sulawesi Barat" },
+  /* ── SULAWESI SELATAN ── */
+  "Makassar":          { pass:"1234", code:"MKS", prov:"Sulawesi Selatan" },
+  "Parepare":          { pass:"1234", code:"PRE", prov:"Sulawesi Selatan" },
+  "Palopo":            { pass:"1234", code:"PLP", prov:"Sulawesi Selatan" },
+  /* ── SULAWESI TENGGARA ── */
+  "Kendari":           { pass:"1234", code:"KDI", prov:"Sulawesi Tenggara" },
+  "Bau-Bau":           { pass:"1234", code:"BAU", prov:"Sulawesi Tenggara" },
+  /* ── MALUKU ── */
+  "Ambon":             { pass:"1234", code:"AMB", prov:"Maluku" },
+  "Tual":              { pass:"1234", code:"TUL", prov:"Maluku" },
+  /* ── MALUKU UTARA ── */
+  "Ternate":           { pass:"1234", code:"TTE", prov:"Maluku Utara" },
+  "Tidore Kepulauan":  { pass:"1234", code:"TDR", prov:"Maluku Utara" },
+  /* ── PAPUA BARAT ── */
+  "Manokwari":         { pass:"1234", code:"MKW", prov:"Papua Barat" },
+  /* ── PAPUA BARAT DAYA ── */
+  "Sorong":            { pass:"1234", code:"SOQ", prov:"Papua Barat Daya" },
+  /* ── PAPUA ── */
+  "Jayapura":          { pass:"1234", code:"DJJ", prov:"Papua" },
+  /* ── PAPUA SELATAN ── */
+  "Merauke":           { pass:"1234", code:"MKQ", prov:"Papua Selatan" },
+  /* ── PAPUA TENGAH ── */
+  "Nabire":            { pass:"1234", code:"NBR", prov:"Papua Tengah" },
+  /* ── PAPUA PEGUNUNGAN ── */
+  "Wamena":            { pass:"1234", code:"WMX", prov:"Papua Pegunungan" },
 };
 
 let currentBranch = null;
@@ -1057,7 +1360,8 @@ function startApp() {
   document.getElementById('app').style.display = 'block';
 
   const b = currentBranch;
-  document.getElementById('h-branch-name').textContent = b;
+  const prov = BRANCHES[b].prov || '';
+  document.getElementById('h-branch-name').textContent = `${prov} — ${b}`;
   document.getElementById('h-username').textContent = BRANCHES[b].code;
   document.getElementById('h-avatar').textContent = BRANCHES[b].code[0];
   document.getElementById('page-date').textContent =
